@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background font-sans text-primary antialiased;
+  }
+}
+
+@layer components {
+  .page-title-regular {
+    @apply text-2xl font-normal text-primary;
+  }
+  .page-title-bold {
+    @apply text-2xl font-bold text-primary;
+  }
+}
